@@ -21,8 +21,7 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-
-      -
+          
       - name: Install Android packages
         run: |
           SDK_ROOT="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
